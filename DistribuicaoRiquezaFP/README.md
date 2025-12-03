@@ -15,7 +15,7 @@ Este é um software completo e profissional para modelar e visualizar a distribu
 - ✅ Cálculo do coeficiente de Gini
 - ✅ Curva de Lorenz
 - ✅ Estatísticas completas (média, mediana, percentis, entropia)
-- ✅ Variáveis em **português**
+
 
 ### Interface Python
 - ✅ Interface gráfica moderna com tkinter
